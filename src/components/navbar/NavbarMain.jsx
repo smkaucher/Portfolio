@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 import NavbarLogo from "./NavbarLogo";
 import NavbarLinks from "./NavbarLinks";
-import NavbarBtn from "./NavbarBtn";
+import NavbarBtn, { CvBtn } from "./NavbarBtn";
 import NavbarToggler from "./NavbarToggler";
 import ThemeToggle from "./ThemeToggle";
 
@@ -37,7 +37,8 @@ const NavbarMain = () => {
 
           <div className="flex items-center gap-2">
             <ThemeToggle />
-            <div className="hidden sm:block">
+            <div className="hidden sm:flex items-center gap-2">
+              <CvBtn />
               <NavbarBtn />
             </div>
             <div className="lg:hidden">
@@ -54,6 +55,7 @@ const NavbarMain = () => {
         >
           <div className="px-4 pb-5 pt-1 flex flex-col gap-3 items-start">
             <NavbarLinks mobile />
+            <CvBtn />
           </div>
         </div>
       </div>

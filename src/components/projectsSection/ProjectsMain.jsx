@@ -23,6 +23,16 @@ const featured = {
 
 const projects = [
   {
+    name: "Golden Life",
+    description:
+      "Multi-vendor e-commerce platform where vendors sell and customers shop through web and mobile apps. Live in production.",
+    year: "2026",
+    status: "Live",
+    image: "/images/goldenlife.png",
+    link: "https://www.goldenlifeltd.com/",
+    tags: ["Multi-vendor", "E-commerce"],
+  },
+  {
     name: "LuxoBD",
     description: "No.1 wallet brand in Bangladesh. Live e-commerce store.",
     year: "Sept 2025",
@@ -30,6 +40,36 @@ const projects = [
     image: "/images/website-img-1.jpg",
     link: "https://www.luxobd.com",
     tags: ["Web", "E-commerce"],
+  },
+  {
+    name: "SkovRetreat",
+    description:
+      "Hotel website for a stay in Copenhagen, Denmark, with easy reservation and guest-friendly service. My first international project.",
+    year: "2026",
+    status: "Live",
+    image: "/images/skovretreat.jpg",
+    link: "https://skovretreat.dk/",
+    tags: ["Hotel", "Denmark"],
+  },
+  {
+    name: "Reganto IT CMS",
+    description:
+      "Office management system for attendance, salary, tasks and accounts. Handles employees, departments and daily team activity.",
+    year: "2026",
+    status: "Live",
+    image: "/images/regantoit-cms.png",
+    link: "https://cms.regantoitsolution.com/",
+    tags: ["HR", "Attendance", "Payroll"],
+  },
+  {
+    name: "Reganto IT Solution",
+    description:
+      "Digital studio website for software, UI/UX design, branding, marketing and cyber security services. Built for startups and growing companies.",
+    year: "2026",
+    status: "Live",
+    image: "/images/regantoit-web.png",
+    link: "https://regantoitsolution.com/",
+    tags: ["Agency", "Website"],
   },
   {
     name: "Style Loop",
