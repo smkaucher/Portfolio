@@ -23,6 +23,16 @@ const featured = {
 
 const projects = [
   {
+    name: "Golden Life",
+    description:
+      "Multi-vendor e-commerce platform where vendors sell and customers shop through web and mobile apps. Live in production.",
+    year: "2026",
+    status: "Live",
+    image: "/images/goldenlife.png",
+    link: "https://www.goldenlifeltd.com/",
+    tags: ["Multi-vendor", "E-commerce"],
+  },
+  {
     name: "LuxoBD",
     description: "No.1 wallet brand in Bangladesh. Live e-commerce store.",
     year: "Sept 2025",
@@ -32,12 +42,42 @@ const projects = [
     tags: ["Web", "E-commerce"],
   },
   {
+    name: "Reganto Group of Company",
+    description:
+      "Corporate website for a power and engineering company: complete substation solutions, products and industry services, with English and Bangla support.",
+    year: "2026",
+    status: "Live",
+    image: "/images/regantogroup.png",
+    link: "https://www.regantogroupofcompany.com/",
+    tags: ["Corporate", "Power & Engineering"],
+  },
+  {
+    name: "Reganto IT CMS",
+    description:
+      "Office management system for attendance, salary, tasks and accounts. Handles employees, departments and daily team activity.",
+    year: "2026",
+    status: "Live",
+    image: "/images/regantoit-cms.png",
+    link: "https://cms.regantoitsolution.com/",
+    tags: ["HR", "Attendance", "Payroll"],
+  },
+  {
+    name: "Reganto IT Solution",
+    description:
+      "Digital studio website for software, UI/UX design, branding, marketing and cyber security services. Built for startups and growing companies.",
+    year: "2026",
+    status: "Live",
+    image: "/images/regantoit-web.png",
+    link: "https://regantoitsolution.com/",
+    tags: ["Agency", "Website"],
+  },
+  {
     name: "Style Loop",
     description: "Full e-commerce app with a Laravel API and React front-end.",
     year: "Jan 2025",
     status: "Source",
     image: "/images/website-img-130.jpg",
-    link: "https://github.com/kaucher018/Ecommerce-react-laravel-",
+    link: "https://github.com/smkaucher/Ecommerce-react-laravel-",
     tags: ["Laravel", "React"],
   },
   {
@@ -46,7 +86,7 @@ const projects = [
     year: "Dec 2024",
     status: "Source",
     image: "/images/website-img-10.png",
-    link: "https://github.com/kaucher018/ecommerce-website-by-laravel",
+    link: "https://github.com/smkaucher/ecommerce-website-by-laravel",
     tags: ["Laravel", "PHP"],
   },
   {
@@ -55,7 +95,7 @@ const projects = [
     year: "In progress",
     status: "WIP",
     image: "/images/Alternative-Social-Media-Platform-Blog-Resized.webp",
-    link: "https://github.com/kaucher018/Snaptok-social-media-laravel-",
+    link: "https://github.com/smkaucher/Snaptok-social-media-laravel-",
     tags: ["Laravel", "Social"],
   },
 ];
