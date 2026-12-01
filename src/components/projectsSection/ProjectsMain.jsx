@@ -42,14 +42,14 @@ const projects = [
     tags: ["Web", "E-commerce"],
   },
   {
-    name: "SkovRetreat",
+    name: "Reganto Group of Company",
     description:
-      "Hotel website for a stay in Copenhagen, Denmark, with easy reservation and guest-friendly service. My first international project.",
+      "Corporate website for a power and engineering company: complete substation solutions, products and industry services, with English and Bangla support.",
     year: "2026",
     status: "Live",
-    image: "/images/skovretreat.jpg",
-    link: "https://skovretreat.dk/",
-    tags: ["Hotel", "Denmark"],
+    image: "/images/regantogroup.png",
+    link: "https://www.regantogroupofcompany.com/",
+    tags: ["Corporate", "Power & Engineering"],
   },
   {
     name: "Reganto IT CMS",
