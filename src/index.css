@@ -89,6 +89,22 @@ body {
   box-shadow: var(--glass-shadow);
 }
 
+/* navbar before scrolling: transparent on desktop, frosted on phones/tablets
+   so the links never sit directly on top of the hero text */
+.nav-idle {
+  border: 1px solid transparent;
+  background: transparent;
+}
+@media (max-width: 1023px) {
+  .nav-idle {
+    background: var(--glass-bg-strong);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    backdrop-filter: blur(24px) saturate(180%);
+    border-color: var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+}
+
 /* day mode: plain white page, no decorative glows */
 :root[data-theme="light"] .hero-deco {
   display: none;

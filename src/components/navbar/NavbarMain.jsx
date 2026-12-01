@@ -25,7 +25,7 @@ const NavbarMain = () => {
         } ${
           scrolled || menuOpen
             ? "glass-strong shadow-cyanShadow"
-            : "border border-transparent bg-transparent"
+            : "nav-idle"
         }`}
       >
         <div className="h-14 pl-5 pr-2.5 flex items-center justify-between gap-4">
@@ -37,7 +37,7 @@ const NavbarMain = () => {
 
           <div className="flex items-center gap-2">
             <ThemeToggle />
-            <div className="hidden sm:flex items-center gap-2">
+            <div className="hidden md:flex items-center gap-2">
               <CvBtn />
               <NavbarBtn />
             </div>
@@ -50,12 +50,15 @@ const NavbarMain = () => {
         {/* mobile dropdown */}
         <div
           className={`lg:hidden overflow-hidden transition-all duration-500 ${
-            menuOpen ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"
+            menuOpen ? "max-h-[520px] opacity-100" : "max-h-0 opacity-0"
           }`}
         >
           <div className="px-4 pb-5 pt-1 flex flex-col gap-3 items-start">
             <NavbarLinks mobile />
-            <CvBtn />
+            <div className="flex flex-wrap items-center gap-2 pt-1 md:hidden">
+              <CvBtn />
+              <NavbarBtn />
+            </div>
           </div>
         </div>
       </div>

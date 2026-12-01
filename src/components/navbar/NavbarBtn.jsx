@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link } from "react-scroll";
 import { LuArrowDownRight, LuDownload, LuEye, LuX } from "react-icons/lu";
+import PdfPages from "./PdfPages";
 
 const NavbarBtn = () => {
   return (
@@ -47,15 +48,6 @@ export const CvBtn = ({ className = "" }) => {
           <LuEye className="text-base" />
           View CV
         </button>
-        <a
-          href={CV_URL}
-          download="SM-Kaucher-Ahmed-CV.pdf"
-          aria-label="Download CV"
-          title="Download CV"
-          className="inline-flex items-center justify-center h-9 w-9 rounded-full border border-cyan/40 text-cyan transition-all duration-300 hover:bg-cyan/10"
-        >
-          <LuDownload className="text-base" />
-        </a>
       </div>
 
       {open &&
@@ -91,11 +83,7 @@ export const CvBtn = ({ className = "" }) => {
                   </button>
                 </div>
               </div>
-              <iframe
-                title="CV preview"
-                src={`${CV_URL}#toolbar=0&navpanes=0&view=FitH`}
-                className="h-full w-full flex-1 bg-white"
-              />
+              <PdfPages url={CV_URL} />
             </div>
           </div>,
           document.body

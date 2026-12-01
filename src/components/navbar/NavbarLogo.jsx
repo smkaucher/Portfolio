@@ -6,7 +6,7 @@ const NavbarLogo = () => {
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }}
-      className="font-mono text-lg sm:text-xl font-semibold tracking-tight select-none"
+      className="whitespace-nowrap font-mono text-lg sm:text-xl font-semibold tracking-tight select-none"
     >
       <span className="text-darkCyan">&lt;</span>
       <span className="text-lightCyan">Kaucher</span>
